@@ -21,15 +21,18 @@ export function PricingView({ locale, t }: { locale: SiteLocale; t: Messages }) 
     if (!res.ok && res.error) setMsg(res.error);
   }
 
+  const zh = locale === "zh" || locale === "zh-tw";
+
   return (
     <main className="tm-wrap tm-page">
       <h1>{t.pricingTitle}</h1>
       <p className="tm-lead">{t.pricingSub}</p>
 
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权限 */}
       {!account.loggedIn && (
         <div className="tm-signin-bar">
-          <span>{t.pricingSignInNote}</span>
-          <button type="button" className="tm-btn tm-btn-primary" onClick={() => startGoogleSignIn()}>{t.signInGoogle}</button>
+          <span>{zh ? "已有 Pro？使用 Google 登录恢复权限。" : "Already own Pro? Sign in with Google to restore access."}</span>
+          <button type="button" className="tm-btn" onClick={() => startGoogleSignIn()}>{t.signInGoogle}</button>
         </div>
       )}
 
@@ -70,6 +73,15 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
   const [staff, setStaff] = useState(10);
   const [viewers, setViewers] = useState(4);
   const [cycle, setCycle] = useState<"annual" | "monthly">("annual");
+  const [msg, setMsg] = useState("");
+
+  // 导出页免前置登录直接发起结账
+  async function handleUnlock() {
+    setMsg("");
+    trackEvent("checkout_started", "pro");
+    const res = await startCheckout("pro");
+    if (!res.ok && res.error) setMsg(res.error);
+  }
 
   return (
     <main className="tm-wrap tm-page">
@@ -95,12 +107,16 @@ export function ExportView({ locale, t }: { locale: SiteLocale; t: Messages }) {
           <a className="tm-btn" href={`/api/export/sample?staff=${staff}&viewers=${viewers}&cycle=${cycle}`} onClick={() => trackEvent("sample_download", "export")}>{t.downloadSample}</a>
           {account.active ? (
             <a className="tm-btn tm-btn-primary" href={`/api/export/workbook?staff=${staff}&viewers=${viewers}&cycle=${cycle}`} onClick={() => trackEvent("export_download", "full")}>{t.exportTitle} (.xlsx)</a>
-          ) : account.loggedIn ? (
-            <button type="button" className="tm-btn tm-btn-primary" onClick={() => startCheckout("pro")}>{t.unlockPro}</button>
           ) : (
-            <button type="button" className="tm-btn tm-btn-primary" onClick={() => startGoogleSignIn()}>{t.signInGoogle}</button>
+            <>
+              <button type="button" className="tm-btn tm-btn-primary" onClick={handleUnlock}>{t.unlockPro}</button>
+              {!account.loggedIn && (
+                <button type="button" className="tm-btn" onClick={() => startGoogleSignIn()}>{t.signInGoogle}</button>
+              )}
+            </>
           )}
         </div>
+        {msg && <p style={{ color: "var(--tm-accent)", margin: 0 }}>{msg}</p>}
         <p className="tm-stage-meta" style={{ margin: 0 }}>5 sheets: Inputs, Rate Comparison, Team &amp; Viewer Matrix, Full Directory, Timesheet &amp; Invoicing Scorecard.</p>
       </div>
       <div style={{ marginTop: 18 }}>
