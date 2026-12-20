@@ -1,0 +1,71 @@
+{
+  "slug": "seat-minimums-and-viewer-seat-costs",
+  "title": "最低付费席位与客户只读权限：代理机构如何避开超支",
+  "summary": "解析 Everhour、Scoro、Hubstaff 等最低席位条款及只读查看收费如何拉开与免费访客方案的年度差额。",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "为什么网页标价总是低于实际账单",
+      "paragraphs": [
+        "很多代理机构明明按官网价格做好了预算，年底查账时却发现多花了一大截。标价和实付之间通常隔着三条条款：最低付费席位要求、只读查看及客户账号是否按全价收费、以及月付与年付的单价差额。",
+        "截至 2026-12-20，TimeMerlin 已核实费率的 48 款工具里，有 4 款设有超过 1 人的最低付费席位（Everhour、Scoro、Hubstaff、Rize），ActiveCollab 入门提供 3 人打包价，Productive 的 Essential 档则按 10 人年付 $100/月报价。影响更大的是外部查看权限：19 款工具把只读查看账号按全价收费，另 29 款提供免费的无限访客权限。"
+      ],
+      "bullets": [
+        "1–4 人小团队最容易在最低席位上多花钱，每个月都要为没人使用的空账号买单。",
+        "需要给客户开放进度查看的 6–25 人团队，最容易在付费查看席位上失控，连财务审核与高管只看不填工时也要付费。",
+        "20–50 人以上的成长型机构，按人头累加的月费会很快甩开固定封顶套餐，一年差出几千到上万美元。"
+      ]
+    },
+    {
+      "heading": "最低付费席位：小团队多交了多少空席位费",
+      "paragraphs": [
+        "一旦套餐规定最少 5 人起买，没用上的席位就是纯浪费。假设一个 2 人工作室按年付购买：Everhour Team（$8.50/席，最少 5 席）每月要交 $42.50（$510/年），其中 3 个空席位白白多花 $25.50/月（$306/年）。同样 2 人选 Scoro Core（$17/席，最少 5 席），每月实付 $85（$1,020/年），3 个空席位多花 $51/月（$612/年）。",
+        "到了 3 人工作室，差额依旧明显。Everhour 仍收 $42.50/月（$510/年），空出的 2 席占 $17/月（$204/年），每人实际摊到 $14.17/月。Scoro 仍收 $85/月（$1,020/年），空出的 2 席占 $34/月（$408/年），每人实际摊到 $28.33/月。相比之下，Harvest Teams（$9/席，无最低人数）只需 $27/月（$324/年），比 Everhour 一年省 $186。最低 2 席的产品浪费相对小一些：Hubstaff Starter（$4.99/席）起步 $9.98/月（$119.76/年），Rize Team（月付 $39.99/席）起步 $79.98/月（$959.76/年）。ActiveCollab 则用 $12.50/月（年付）的 3 人打包价覆盖了小团队。"
+      ],
+      "bullets": [
+        "1 人单独购买付费起步价：Hubstaff 为 $9.98/月（$119.76/年）；ActiveCollab 3 人打包为 $12.50/月（$150/年）；Everhour 为 $42.50/月（$510/年）；Rize Team 为 $79.98/月（$959.76/年）；Scoro 为 $85/月（$1,020/年）。",
+        "附加组件也可能带起购门槛：Time Doctor Standard（年付 $12/人，月付 $14/人）本身无最低人数，但 Data & Security 附加包每席加 $3 且最少 15 人起买，哪怕 6 人团队也要额外多出 $45/月（$540/年）。",
+        "3 人无门槛平替（年付）：WebWork Tracker 或 TimeCamp 为 $11.97/月（$143.64/年）；My Hours 为 $12/月（$144/年）；TrackingTime 或 Apploye 为 $13.50/月（$162/年）；Paymo Starter 为 $17.70/月（$212.40/年）。"
+      ]
+    },
+    {
+      "heading": "付费查看席位对比免费客户访客（10 人测算）",
+      "paragraphs": [
+        "给一个 10 人团队加上 4 个只看不填的客户、合伙人或财务审批人，如果软件按全价收取查看账号费，账单立刻上涨 40%。在 TimeMerlin 已核实的 2026 费率中，把额外查看账号按全价计费的工具包括：Harvest（$9）、Everhour（$8.50）、Time Doctor（$12）、Timely（$9）、Productive（$10）、Scoro（$17）、actiTIME（$6）、My Hours（$4）、TimeCamp（$3.99）、TMetric（$7）、DeskTime（$6.42）、Beebole（$9）、Clockodo（$9.50）、Timeneye（$7）、Timing（$11）、Hubstaff（$4.99）、Rize（$39.99）、WebWork Tracker（$3.99）和 Apploye（$4.50）。",
+        "单看这 4 个只读账号，一年就要多花：Everhour $408（$34/月）、Harvest $432（$36/月）、Time Doctor $576（$48/月）、Scoro $816（$68/月）。而免费访客方案对不填工时的外部客户收 $0：TrackingTime（$4.50）、Paymo（$5.90）、Float（按排期资源 $7）、Runn（按排期资源 $7）、Bonsai（$9）、Toggl Track（$9）、Avaza（$9.96）、ActiveCollab（Pro $10）、Tick（30 项目固定 $49/月）、ProofHub（固定 $89/月）、Basecamp（10 人内 $79/月）、Clockify（基础版 $0）、Kimai（开源 $0）和 solidtime（开源 $0）。"
+      ],
+      "bullets": [
+        "10 人加 4 个查看账号（年付，查看收费）：TimeCamp / WebWork 为 $55.86/月（$670.32/年）；My Hours 为 $56/月（$672/年）；Apploye 为 $63/月（$756/年）；actiTIME 为 $84/月（$1,008/年）；Everhour 为 $119/月（$1,428/年）；Harvest 为 $126/月（$1,512/年）；Productive 为 $140/月（$1,680/年）；Time Doctor 为 $168/月（$2,016/年）；Scoro 为 $238/月（$2,856/年）。",
+        "10 人加 4 个查看账号（年付，访客免费）：Clockify 基础版 $0；TrackingTime 为 $45/月（$540/年）；Tick 30 项目档 $49/月（$588/年）；Paymo 为 $59/月（$708/年）；Float 或 Runn 为 $70/月（$840/年）；Basecamp Pro 为 $79/月（$948/年）；ProofHub 固定 $89/月（$1,068/年）；Bonsai 或 Toggl Track 为 $90/月（$1,080/年）；ActiveCollab Pro 为 $100/月（$1,200/年）。",
+        "10 人加 6 个查看账号例子：Time Doctor 按 16 席收 $192/月（$2,304/年），TrackingTime 只按 10 名内部员工收 $45/月（$540/年），两者一年相差 $1,764。"
+      ]
+    },
+    {
+      "heading": "规模放大后的反超节点：20 人到 50 人",
+      "paragraphs": [
+        "当团队达到 20 人并接入 10 个外部客户，查看席位费就会让年度账单迅速膨胀。Harvest（$9）按 30 席收 $270/月（$3,240/年），Everhour（$8.50）为 $255/月（$3,060/年），Time Doctor（$12）为 $360/月（$4,320/年），Scoro Core（$17）高达 $510/月（$6,120/年）。同一规模下，免费访客与封顶方案低得多：TrackingTime 为 $90/月（$1,080/年），Float 或 Runn 为 $140/月（$1,680/年），ActiveCollab Pro 为 $200/月（$2,400/年），ProofHub Ultimate Control 仍固定 $89/月（$1,068/年），比 Harvest 一年省 $2,172，比 Time Doctor 省 $3,252，比 Scoro 省 $5,052。",
+        "扩到 50 人加 20 个查看账号时，差距更明显。Harvest 按 70 席收 $630/月（$7,560/年），Everhour 收 $595/月（$7,140/年），Time Doctor 收 $840/月（$10,080/年），Scoro Core 达到 $1,190/月（$14,280/年）。此时连 Basecamp Pro Unlimited（固定 $329/月，$3,948/年）都比上述全部按席位收费工具便宜；ProofHub 固定 $89/月（$1,068/年）比 Harvest 一年省 $6,492，比 Time Doctor 省 $9,012，比 Scoro 省 $13,212。迁移前别忘核对：ProofHub 和 Basecamp 不自带开票模块，确认公司是否已有现成开票软件。"
+      ],
+      "bullets": [
+        "20 人加 10 个查看账号（年付总价）：ProofHub $1,068；TrackingTime $1,080；Float/Runn $1,680；ActiveCollab $2,400；Everhour $3,060；Harvest $3,240；Basecamp Unlimited $3,948；Time Doctor $4,320；Scoro $6,120。",
+        "50 人加 20 个查看账号（年付总价）：ProofHub $1,068；TrackingTime $2,700；Basecamp Unlimited $3,948；Float/Runn $4,200；ActiveCollab $6,000；Everhour $7,140；Harvest $7,560；Time Doctor $10,080；Scoro $14,280。",
+        "排期资源定义：Float（$7）和 Runn（$7）只对进入排期表的人员收费，不排期的管理层或客户只读账号为 $0。"
+      ]
+    },
+    {
+      "heading": "签约前必问的 6 条采购核对清单",
+      "paragraphs": [
+        "在批准年付订单之前，建议把下面 6 个问题直接发给厂商销售或在公开条款页逐项确认。拿到书面答复，能避开年中临时补缴差价的麻烦。"
+      ],
+      "bullets": [
+        "最低付费人数：主套餐和选配功能包有没有最低人数限制（例如 Everhour/Scoro 最少 5 人、Hubstaff/Rize 最少 2 人、Time Doctor 安全附加包最少 15 人）？",
+        "外部客户权限：客户查看工时汇总与项目进度能否使用 $0 访客账号，还是要占一个正式付费席位？",
+        "内部只读角色：从不打卡填工时的合伙人、财务记账人员或人事审核员，是否也需要单独付费？",
+        "排期人员界定：若选用 Float 或 Runn 等排期工具，提前问清兼职顾问、外包和项目经理哪些需要计入付费资源、哪些可归为免费查看。",
+        "月付与年付弹性：若团队人数随短期项目波动，核对月付价差（如 Apploye 月付 $7 对比年付 $4.50，TrackingTime $6 对比 $4.50，ProofHub $99 对比 $89）以及临时加人如何按天计费。",
+        "套餐上限与开票额外费用：核实人数上限（Timely Starter 限 5 人、Basecamp Pro 限 10 人、ProofHub Ultimate 限 100 人），并确认审批和开票是否需要从免费档升级（如 Clockify Standard 年付 $5.49 / 月付 $6.99）或另购开票工具。"
+      ]
+    }
+  ],
+  "disclaimer": "文中所有厂商费率、最低席位规则与查看席位收费分类均源自 2026-12-20 在 TimeMerlin 目录核实的公开美元报价，厂商可能随时调整。本指南仅供代理机构内部预算测算使用，不构成薪酬税务、劳动法规或法律建议。"
+}

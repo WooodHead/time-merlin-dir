@@ -1,0 +1,92 @@
+{
+  "slug": "agency-timesheet-migration-rfp-checklist",
+  "title": "Agency Timesheet Migration & RFP Evaluation Checklist",
+  "summary": "Score time tracking vendors using the exact 7-criterion TimeMerlin workbook rubric, verify annual vs monthly cost traps with 2026-12-20 pricing benchmarks, run a safe parallel migration, and document non-payroll-tax scoping boundaries.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Set Your Procurement Scope Before Contacting Vendors",
+      "paragraphs": [
+        "Most failed agency timesheet rollouts happen because teams compare headline per-seat prices before counting every account type they actually need. Before requesting demos or exporting historical data, freeze one shared headcount and workflow brief across finance, operations, and delivery leads."
+      ],
+      "bullets": [
+        "Tracked billable staff vs non-billable approvers: List every employee, contractor, and partner who will log hours or approve submissions.",
+        "Client and guest viewer count: Count external stakeholders who need read-only progress or budget views without entering time.",
+        "Billing workflow split: Decide whether time entries must generate client invoices and retainer alerts inside the tracker, or export cleanly to separate accounting software.",
+        "Connected project tools: Name the exact PM trackers already in daily use (such as Jira, Linear, or Asana) so embedded timer tests happen against real boards."
+      ]
+    },
+    {
+      "heading": "Weighted 7-Criterion Vendor Scorecard (Matches TimeMerlin Workbook)",
+      "paragraphs": [
+        "The evaluation weights below match the Timesheet & Invoicing Scorecard sheet in the TimeMerlin Excel workbook directly. Score each shortlisted vendor from 0 (missing or unacceptable) to 5 (proven in live trial) and multiply by each criterion weight for a maximum weighted score of 5.00."
+      ],
+      "bullets": [
+        "Annualized cost including seat minimums — 25% weight: 5 = predictable total annual spend with zero wasted seats; 3 = minor seat-minimum or tier jump; 0 = hidden add-ons push cost far over budget.",
+        "Free client/guest viewer seats — 15% weight: 5 = unlimited free read-only clients or guests; 3 = capped free viewer tier covering current need; 0 = every client viewer bills at full staff seat price.",
+        "Built-in invoicing & retainer budgets — 15% weight: 5 = recurring retainer caps, burn alerts, and direct invoicing included in the quoted tier; 3 = budgets included but invoicing requires an upgrade or add-on; 0 = manual spreadsheet export only.",
+        "PM/Jira/Linear/Asana embedded timers — 15% weight: 5 = native embedded timers with two-way project and task sync; 3 = browser extension timer working reliably on target boards; 0 = disconnected manual copying of task IDs.",
+        "Timesheet approvals & export formats — 10% weight: 5 = weekly lock, manager approval, audit history, and clean CSV/XLSX/PDF exports; 3 = approvals available but limited export fields; 0 = no lockable approval workflow.",
+        "Data ownership / self-hosted option — 10% weight: 5 = full self-hosted option or documented API + complete bulk export on cancellation; 3 = scheduled CSV backups and documented API; 0 = restrictive lock-in or missing export history.",
+        "Mobile & desktop timer reliability — 10% weight: 5 = offline-safe mobile and desktop apps with idle detection and low battery drain; 3 = reliable web timer with basic mobile app; 0 = dropped entries or broken background sync in pilot."
+      ]
+    },
+    {
+      "heading": "Real 2026-12-20 Cost Benchmarks for 10 Staff + 4 Client Viewers",
+      "paragraphs": [
+        "The worked example below applies published annual rates verified in the TimeMerlin catalog on 2026-12-20 to a common 10-staff agency giving 4 clients read-only access. Notice how paid viewer seats change the ranking versus headline sticker rates."
+      ],
+      "bullets": [
+        "Clockify (Free / Standard): $0/mo on Free unlimited tracking; Standard ($5.49/user/mo annual, $6.99 monthly, 21% annual discount) adds approvals and invoicing, totaling $54.90/mo ($658.80/yr) for 10 staff with free viewers.",
+        "actiTIME (Cloud Paid): $6/user/mo annual (14% annual discount) with invoicing included and paid viewers, totaling $84.00/mo ($1,008/yr) for 10 staff + 4 viewers; drops to $5 at scale or $120/user one-time self-hosted.",
+        "ProofHub (Ultimate Control): $89/mo flat annual ($99 monthly, 10% discount) for up to 100 people with free viewers = $1,068/yr. No built-in invoicing.",
+        "Toggl Track (Starter): $9/user/mo annual (10% discount, free up to 5 users, unlimited free viewers) = $90/mo ($1,080/yr). Adds billable rates and budgets; no built-in invoicing. Premium is $16/user/mo.",
+        "ActiveCollab (Pro): $10/user/mo annual (15% discount, unlimited free clients, invoicing included) = $100/mo ($1,200/yr). Small teams up to 3 seats pay a $12.50/mo bundle; Pro+Get Paid is $15/user/mo.",
+        "Everhour (Team): $8.50/seat/mo annual (15% discount, 5-seat minimum, Asana/Jira/Linear embedded timers, invoicing included, paid viewers) = $119/mo ($1,428/yr) for 10 staff + 4 viewers.",
+        "Harvest (Teams): $9/seat/mo annual (20% discount, 1 seat free, invoicing included, paid viewers) = $126/mo ($1,512/yr) for 10 staff + 4 viewers.",
+        "Productive (Essential): $10/user/mo annual (17% discount, invoicing included, paid viewers) = $140/mo ($1,680/yr) for 10 staff + 4 viewers. Professional tier is $25/user/mo.",
+        "Scoro (Core): $17/user/mo annual (15% discount, 5-seat minimum, invoicing included, paid viewers) = $238/mo ($2,856/yr) for 10 staff + 4 viewers. Growth is $29 and Performance is $57/user/mo.",
+        "Small-team seat-minimum check (3 staff, 0 viewers annual): Everhour bills 5 seats minimum ($42.50/mo, $510/yr) and Scoro bills 5 seats minimum ($85/mo, $1,020/yr), while Harvest bills 3 seats ($27/mo, $324/yr), ActiveCollab offers its 3-seat bundle ($12.50/mo, $150/yr), and Toggl Track stays $0 under its 5-user free cap.",
+        "Self-hosted alternatives: Kimai (5,224 stars, AGPL-3.0), solidtime (9,188 stars, AGPL-3.0), and Invoice Ninja (10,757 stars, Elastic-2.0) carry $0 software license fees plus your VPS and maintenance budget."
+      ]
+    },
+    {
+      "heading": "RFP Questions That Expose Hidden Pricing & Migration Friction",
+      "paragraphs": [
+        "Send these standardized written questions to every finalist before signing an annual order form. Vague answers during sales calls usually turn into change-order fees or manual billing cleanups later."
+      ],
+      "bullets": [
+        "Exact seat definition: Which roles trigger a paid seat — read-only clients, finance approvers, archived contractors, or suspended staff?",
+        "Seat-minimum and mid-term growth rules: Are annual seats prorated upward and downward, or only upward with no refunds until renewal?",
+        "Monthly vs annual price gap: Confirm the real month-to-month rate if the rollout slips past trial or the agency declines an annual lock-in.",
+        "Historical rate protection: If a staff member's billable rate changes mid-year, do locked past timesheets and previously issued invoices keep their original rates?",
+        "Bulk export SLA on exit: Can an administrator export all raw entries, task notes, approval timestamps, and PDF invoices in standard CSV/JSON/PDF without paying a vendor professional-services fee?"
+      ]
+    },
+    {
+      "heading": "4-Week Parallel-Run Migration Plan",
+      "paragraphs": [
+        "Never switch an entire client-billing agency overnight on the last Friday of the month. Run a short parallel overlap so invoicing totals match before you retire the legacy tool."
+      ],
+      "bullets": [
+        "Week 0 — Audit & mapping: Export active clients, projects, tasks, billable flags, and historical rate cards from the old system. Archive closed projects so the new workspace stays uncluttered.",
+        "Week 1 — Sandbox build & test import: Configure SSO, roles, approval chains, PM integrations, and rounding rules in the new vendor. Import a single test client and generate one sample invoice.",
+        "Weeks 2–3 — Parallel dual-entry pilot: Pick 1–2 representative delivery teams (about 20–30% of staff) to log hours in both systems. Compare weekly totals, missing-entry prompts, overtime flags, and embedded Jira/Linear/Asana timer reliability.",
+        "Week 4 — Cutover & invoice check: Lock the previous month in the old tool, issue final legacy invoices, and verify open retainer balances carried forward match to the exact hour. Migrate the remaining staff on Monday morning.",
+        "Day 30 — Archive & cancellation check: Download a complete read-only export (CSV, invoice PDFs, audit logs) from the retired vendor into agency cloud storage before canceling paid seats."
+      ]
+    },
+    {
+      "heading": "Explicit Non-Payroll-Tax & Non-Labor-Law Boundary",
+      "paragraphs": [
+        "Agency project time trackers and this RFP checklist exist strictly to track project delivery hours, manage retainer budgets, prepare client invoices, and compare software licensing budgets. Do not treat a timesheet vendor selection as compliance sign-off for employment law or payroll tax filings."
+      ],
+      "bullets": [
+        "Outside tool scope: Payroll tax withholding, W-2/1099 or local contractor classification, statutory overtime multipliers, mandatory meal/rest break rules, sick-leave accrual statutes, and multi-jurisdiction labor audits.",
+        "Required professional review: Confirm wage-and-hour rules, electronic record retention laws, and tax invoicing requirements with a licensed payroll provider, CPA, or employment attorney before finalizing policy.",
+        "Approval controls note: Manager timesheet approval confirms client-billing readiness and project cost accuracy; it does not replace certified payroll review or statutory labor compliance checks."
+      ]
+    }
+  ],
+  "disclaimer": "Budgeting and software procurement reference only: vendor pricing checked 2026-12-20 from public pages. This checklist and the TimeMerlin workbook do not constitute payroll tax, accounting, labor-law, or legal advice."
+}

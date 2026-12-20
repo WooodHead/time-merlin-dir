@@ -1,0 +1,104 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "time-merlin-dir",
+  "compatibility_date": "2025-11-18",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "main": "src/worker/index.ts",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist/client"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "triggers": {
+    "crons": [
+      "35 8 * * *"
+    ]
+  },
+  "vars": {
+    "SITE_STAGE": "prod",
+    "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+    "INDEXNOW_KEY": "8539844b2a0858e20500e0032be97c6d"
+  },
+  "routes": [
+    {
+      "pattern": "timemerlin.windseed.app/*",
+      "zone_name": "windseed.app"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "time-merlin-dir-db",
+      "database_id": "1952f17e-12f9-4633-aa73-8923d448c768",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "time-merlin-dir-dev",
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "8539844b2a0858e20500e0032be97c6d"
+      },
+      "routes": [
+        {
+          "pattern": "timemerlin-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "time-merlin-dir-db-dev",
+          "database_id": "4cccfe2a-4824-4f88-903d-e04ad6547e65",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "time-merlin-dir",
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "8539844b2a0858e20500e0032be97c6d"
+      },
+      "routes": [
+        {
+          "pattern": "timemerlin.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "time-merlin-dir-db",
+          "database_id": "1952f17e-12f9-4633-aa73-8923d448c768",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

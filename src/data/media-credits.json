@@ -1,0 +1,1258 @@
+[
+  {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "sourceUrl": "https://toggl.com/track/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "harvest",
+    "name": "Harvest",
+    "sourceUrl": "https://www.getharvest.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clockify",
+    "name": "Clockify",
+    "sourceUrl": "https://clockify.me/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "everhour",
+    "name": "Everhour",
+    "sourceUrl": "https://everhour.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "hubstaff",
+    "name": "Hubstaff",
+    "sourceUrl": "https://hubstaff.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "time-doctor",
+    "name": "Time Doctor",
+    "sourceUrl": "https://www.timedoctor.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timely",
+    "name": "Timely",
+    "sourceUrl": "https://timelyapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "trackingtime",
+    "name": "TrackingTime",
+    "sourceUrl": "https://trackingtime.co/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "float",
+    "name": "Float",
+    "sourceUrl": "https://www.float.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "forecast",
+    "name": "Forecast",
+    "sourceUrl": "https://www.forecast.app/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "productive",
+    "name": "Productive",
+    "sourceUrl": "https://productive.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "scoro",
+    "name": "Scoro",
+    "sourceUrl": "https://www.scoro.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "bonsai",
+    "name": "Bonsai",
+    "sourceUrl": "https://www.hellobonsai.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "moco",
+    "name": "MOCO",
+    "sourceUrl": "https://www.mocoapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "runn",
+    "name": "Runn",
+    "sourceUrl": "https://www.runn.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "tempo-timesheets",
+    "name": "Tempo Timesheets",
+    "sourceUrl": "https://www.tempo.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "jibble",
+    "name": "Jibble",
+    "sourceUrl": "https://www.jibble.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "myhours",
+    "name": "My Hours",
+    "sourceUrl": "https://myhours.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "tick",
+    "name": "Tick",
+    "sourceUrl": "https://www.tickspot.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timecamp",
+    "name": "TimeCamp",
+    "sourceUrl": "https://www.timecamp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "tmetric",
+    "name": "TMetric",
+    "sourceUrl": "https://tmetric.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "desktime",
+    "name": "DeskTime",
+    "sourceUrl": "https://desktime.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "rize",
+    "name": "Rize",
+    "sourceUrl": "https://rize.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timing",
+    "name": "Timing",
+    "sourceUrl": "https://timingapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timemator",
+    "name": "Timemator",
+    "sourceUrl": "https://timemator.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "tyme",
+    "name": "Tyme",
+    "sourceUrl": "https://www.tyme-app.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clockodo",
+    "name": "Clockodo",
+    "sourceUrl": "https://www.clockodo.com/en/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "memtime",
+    "name": "Memtime",
+    "sourceUrl": "https://www.memtime.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "chrometa",
+    "name": "Chrometa",
+    "sourceUrl": "https://www.chrometa.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timeular",
+    "name": "Early (Timeular)",
+    "sourceUrl": "https://early.app/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timeneye",
+    "name": "Timeneye",
+    "sourceUrl": "https://www.timeneye.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "beebole",
+    "name": "Beebole",
+    "sourceUrl": "https://beebole.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "bigtime",
+    "name": "BigTime",
+    "sourceUrl": "https://www.bigtime.net/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "bqe-core",
+    "name": "BQE CORE",
+    "sourceUrl": "https://www.bqe.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "avaza",
+    "name": "Avaza",
+    "sourceUrl": "https://www.avaza.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "accelo",
+    "name": "Accelo",
+    "sourceUrl": "https://www.accelo.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "teamwork",
+    "name": "Teamwork.com",
+    "sourceUrl": "https://www.teamwork.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clickup",
+    "name": "ClickUp",
+    "sourceUrl": "https://clickup.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "monday",
+    "name": "monday.com",
+    "sourceUrl": "https://monday.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "paymo",
+    "name": "Paymo",
+    "sourceUrl": "https://www.paymoapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "workamajig",
+    "name": "Workamajig",
+    "sourceUrl": "https://www.workamajig.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "mosaic",
+    "name": "Mosaic",
+    "sourceUrl": "https://www.mosaicapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clicktime",
+    "name": "ClickTime",
+    "sourceUrl": "https://www.clicktime.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "dovico",
+    "name": "Dovico",
+    "sourceUrl": "https://www.dovico.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "actitime",
+    "name": "actiTIME",
+    "sourceUrl": "https://www.actitime.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timetac",
+    "name": "TimeTac",
+    "sourceUrl": "https://www.timetac.com/en/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "awork",
+    "name": "awork",
+    "sourceUrl": "https://www.awork.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "zistemo",
+    "name": "zistemo",
+    "sourceUrl": "https://www.zistemo.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timewax",
+    "name": "Timewax",
+    "sourceUrl": "https://www.timewax.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "simplicate",
+    "name": "Simplicate",
+    "sourceUrl": "https://www.simplicate.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "teamleader",
+    "name": "Teamleader",
+    "sourceUrl": "https://www.teamleader.eu/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "gripp",
+    "name": "Gripp",
+    "sourceUrl": "https://www.gripp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clockk",
+    "name": "Clockk",
+    "sourceUrl": "https://clockk.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "insightful",
+    "name": "Insightful",
+    "sourceUrl": "https://www.insightful.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "activtrak",
+    "name": "ActivTrak",
+    "sourceUrl": "https://www.activtrak.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "webwork",
+    "name": "WebWork Tracker",
+    "sourceUrl": "https://www.webwork-tracker.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "apploye",
+    "name": "Apploye",
+    "sourceUrl": "https://apploye.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "traqq",
+    "name": "Traqq",
+    "sourceUrl": "https://traqq.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "hourstack",
+    "name": "HourStack",
+    "sourceUrl": "https://hourstack.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "sunsama",
+    "name": "Sunsama",
+    "sourceUrl": "https://www.sunsama.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "wakatime",
+    "name": "WakaTime",
+    "sourceUrl": "https://wakatime.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "kimai",
+    "name": "Kimai",
+    "sourceUrl": "https://www.kimai.org/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "solidtime",
+    "name": "solidtime",
+    "sourceUrl": "https://www.solidtime.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "activitywatch",
+    "name": "ActivityWatch",
+    "sourceUrl": "https://activitywatch.net/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "wakapi",
+    "name": "Wakapi",
+    "sourceUrl": "https://wakapi.dev/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "super-productivity",
+    "name": "Super Productivity",
+    "sourceUrl": "https://super-productivity.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "invoiceninja",
+    "name": "Invoice Ninja",
+    "sourceUrl": "https://invoiceninja.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timewarrior",
+    "name": "Timewarrior",
+    "sourceUrl": "https://timewarrior.net/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "erpnext",
+    "name": "ERPNext",
+    "sourceUrl": "https://frappe.io/erpnext",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "odoo",
+    "name": "Odoo",
+    "sourceUrl": "https://www.odoo.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timetagger",
+    "name": "TimeTagger",
+    "sourceUrl": "https://timetagger.app/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "redmine",
+    "name": "Redmine",
+    "sourceUrl": "https://www.redmine.org/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "openproject",
+    "name": "OpenProject",
+    "sourceUrl": "https://www.openproject.org/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "plane",
+    "name": "Plane",
+    "sourceUrl": "https://plane.so/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "akaunting",
+    "name": "Akaunting",
+    "sourceUrl": "https://akaunting.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "crater",
+    "name": "Crater",
+    "sourceUrl": "https://craterapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "taiga",
+    "name": "Taiga",
+    "sourceUrl": "https://taiga.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "huly",
+    "name": "Huly",
+    "sourceUrl": "https://huly.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "orangehrm",
+    "name": "OrangeHRM",
+    "sourceUrl": "https://www.orangehrm.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "kimai-cloud",
+    "name": "Kimai Cloud",
+    "sourceUrl": "https://www.kimai.cloud/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "fanurio",
+    "name": "Fanurio",
+    "sourceUrl": "https://www.fanuriotimetracking.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "office-time",
+    "name": "OfficeTime",
+    "sourceUrl": "https://www.officetime.net/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "billings-pro",
+    "name": "Billings Pro",
+    "sourceUrl": "https://www.marketcircle.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "workstatus",
+    "name": "Workstatus",
+    "sourceUrl": "https://www.workstatus.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timenotes",
+    "name": "Timenotes",
+    "sourceUrl": "https://timenotes.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timeclick",
+    "name": "TimeClick",
+    "sourceUrl": "https://www.timeclick.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "actiplans",
+    "name": "actiPLANS",
+    "sourceUrl": "https://www.actiplans.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timeclock-wizard",
+    "name": "TimeClock Wizard",
+    "sourceUrl": "https://www.timeclockwizard.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "proworkflow",
+    "name": "ProWorkflow",
+    "sourceUrl": "https://www.proworkflow.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "workzone",
+    "name": "Workzone",
+    "sourceUrl": "https://www.workzone.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "elorus",
+    "name": "Elorus",
+    "sourceUrl": "https://www.elorus.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "minutedock",
+    "name": "MinuteDock",
+    "sourceUrl": "https://minutedock.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timesheet-mobile",
+    "name": "TimeSheet Mobile",
+    "sourceUrl": "https://www.timesheetmobile.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clockineasy",
+    "name": "ClockInEasy",
+    "sourceUrl": "https://clockineasy.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timeledger",
+    "name": "TimeLedger",
+    "sourceUrl": "https://www.timeledger.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clockshark",
+    "name": "ClockShark",
+    "sourceUrl": "https://www.clockshark.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "exaktime",
+    "name": "ExakTime",
+    "sourceUrl": "https://www.exaktime.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timesheets-com",
+    "name": "Timesheets.com",
+    "sourceUrl": "https://www.timesheets.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "connecteam",
+    "name": "Connecteam",
+    "sourceUrl": "https://connecteam.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "deputy",
+    "name": "Deputy",
+    "sourceUrl": "https://www.deputy.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "homebase",
+    "name": "Homebase",
+    "sourceUrl": "https://www.joinhomebase.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "tanda",
+    "name": "Tanda",
+    "sourceUrl": "https://www.tanda.co/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "hubplanner",
+    "name": "Hub Planner",
+    "sourceUrl": "https://hubplanner.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "teamdeck",
+    "name": "Teamdeck",
+    "sourceUrl": "https://teamdeck.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "resource-guru",
+    "name": "Resource Guru",
+    "sourceUrl": "https://resourceguruapp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "ganttpro",
+    "name": "GanttPRO",
+    "sourceUrl": "https://ganttpro.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "teamgantt",
+    "name": "TeamGantt",
+    "sourceUrl": "https://www.teamgantt.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "celoxis",
+    "name": "Celoxis",
+    "sourceUrl": "https://www.celoxis.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "plutio",
+    "name": "Plutio",
+    "sourceUrl": "https://www.plutio.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "moxie",
+    "name": "Moxie",
+    "sourceUrl": "https://www.withmoxie.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "indy",
+    "name": "Indy",
+    "sourceUrl": "https://www.weareindy.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "activecollab",
+    "name": "ActiveCollab",
+    "sourceUrl": "https://activecollab.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "basecamp",
+    "name": "Basecamp",
+    "sourceUrl": "https://basecamp.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "nifty",
+    "name": "Nifty",
+    "sourceUrl": "https://niftypm.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "proofhub",
+    "name": "ProofHub",
+    "sourceUrl": "https://www.proofhub.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "hive",
+    "name": "Hive",
+    "sourceUrl": "https://hive.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "ruddr",
+    "name": "Ruddr",
+    "sourceUrl": "https://www.ruddr.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "parallax",
+    "name": "Parallax",
+    "sourceUrl": "https://www.getparallax.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timesolv",
+    "name": "TimeSolv",
+    "sourceUrl": "https://www.timesolv.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "leanlaw",
+    "name": "LeanLaw",
+    "sourceUrl": "https://www.leanlaw.co/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "practice-panther",
+    "name": "PracticePanther",
+    "sourceUrl": "https://www.practicepanther.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "mycase",
+    "name": "MyCase",
+    "sourceUrl": "https://www.mycase.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "cosmolex",
+    "name": "CosmoLex",
+    "sourceUrl": "https://www.cosmolex.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "tabs3",
+    "name": "Tabs3",
+    "sourceUrl": "https://www.tabs3.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "karbon",
+    "name": "Karbon",
+    "sourceUrl": "https://karbonhq.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "financial-cents",
+    "name": "Financial Cents",
+    "sourceUrl": "https://financial-cents.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "canopy",
+    "name": "Canopy",
+    "sourceUrl": "https://www.getcanopy.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "springahead",
+    "name": "SpringAhead",
+    "sourceUrl": "https://www.springahead.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "zoho-projects",
+    "name": "Zoho Projects",
+    "sourceUrl": "https://www.zoho.com/projects/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "xero",
+    "name": "Xero",
+    "sourceUrl": "https://www.xero.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "freeagent",
+    "name": "FreeAgent",
+    "sourceUrl": "https://www.freeagent.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "plaky",
+    "name": "Plaky",
+    "sourceUrl": "https://plaky.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "youtrack",
+    "name": "YouTrack",
+    "sourceUrl": "https://www.jetbrains.com/youtrack/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timekeeper",
+    "name": "TimeKeeper",
+    "sourceUrl": "https://www.timekeeper.co.uk/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "calamari",
+    "name": "Calamari",
+    "sourceUrl": "https://calamari.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "factorial",
+    "name": "Factorial",
+    "sourceUrl": "https://factorialhr.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "ontheclock",
+    "name": "OnTheClock",
+    "sourceUrl": "https://www.ontheclock.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "zoomshift",
+    "name": "ZoomShift",
+    "sourceUrl": "https://www.zoomshift.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "sling",
+    "name": "Sling",
+    "sourceUrl": "https://getsling.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "clockit",
+    "name": "ClockIt",
+    "sourceUrl": "https://clockit.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "absence-io",
+    "name": "absence.io",
+    "sourceUrl": "https://www.absence.io/en/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "papershift",
+    "name": "Papershift",
+    "sourceUrl": "https://www.papershift.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "timeflip",
+    "name": "TimeFlip",
+    "sourceUrl": "https://timeflip.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "session",
+    "name": "Session",
+    "sourceUrl": "https://www.stayinsession.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "hours",
+    "name": "Hours",
+    "sourceUrl": "https://hourstimetracking.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "atimelogger",
+    "name": "aTimeLogger",
+    "sourceUrl": "https://www.atimelogger.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "akiflow",
+    "name": "Akiflow",
+    "sourceUrl": "https://akiflow.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "reclaim",
+    "name": "Reclaim.ai",
+    "sourceUrl": "https://reclaim.ai/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "motion",
+    "name": "Motion",
+    "sourceUrl": "https://www.usemotion.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "dubsado",
+    "name": "Dubsado",
+    "sourceUrl": "https://www.dubsado.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "honeybook",
+    "name": "HoneyBook",
+    "sourceUrl": "https://www.honeybook.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "spp-co",
+    "name": "SPP.co",
+    "sourceUrl": "https://spp.co/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "assembly",
+    "name": "Assembly (Copilot)",
+    "sourceUrl": "https://assembly.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "manyrequests",
+    "name": "ManyRequests",
+    "sourceUrl": "https://www.manyrequests.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "projectworks",
+    "name": "Projectworks",
+    "sourceUrl": "https://www.projectworks.io/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "journyx",
+    "name": "Journyx",
+    "sourceUrl": "https://journyx.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  },
+  {
+    "slug": "deltek-ajera",
+    "name": "Deltek Ajera",
+    "sourceUrl": "https://www.deltek.com/",
+    "logoSource": "site-icon",
+    "previewSource": "live-screenshot",
+    "capturedAt": "2026-12-20"
+  }
+]

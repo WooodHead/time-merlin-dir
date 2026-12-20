@@ -1,0 +1,71 @@
+{
+  "slug": "seat-minimums-and-viewer-seat-costs",
+  "title": "Seat Minimums & Client Viewer Fees: Avoiding Budget Surprises",
+  "summary": "Why Everhour (min 5), Scoro (min 5), Hubstaff (min 2), and paid approver seats multiply annual costs compared to free-guest plans.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Why Headline Seat Rates Hide True Spend",
+      "paragraphs": [
+        "Most agency budget overruns on time tracking software happen after the pricing page has already been approved. Three billing terms drive the gap between the advertised per-user rate and the actual invoice: minimum paid seats, paid read-only/client/approver seats, and monthly billing rates that differ from the headline annual price.",
+        "Out of 48 tools with verified pricing in TimeMerlin (checked 2026-12-20), 4 enforce seat minimums above 1 (Everhour, Scoro, Hubstaff, and Rize), ActiveCollab packages 3 seats in its entry bundle, and Productive publishes its Essential tier as $100/mo for 10 users annual. Even more impactful for client-facing agencies, 19 priced tools bill extra viewer seats at the full seat rate, while 29 offer free unlimited viewers or guest access."
+      ],
+      "bullets": [
+        "Small studios (1–4 staff) get hit hardest by minimum-seat floors, paying for unused licenses every single month.",
+        "Client-facing agencies (6–25 staff) get hit hardest by paid viewer seats when account leads, finance reviewers, or external clients only need read-only timesheet access.",
+        "Growing teams (20–50+ staff) often pay double or triple what a flat-fee plan costs because linear seat charges compound every time a client or contractor is invited."
+      ]
+    },
+    {
+      "heading": "Minimum Seat Floors: Small-Team Overpayment Math",
+      "paragraphs": [
+        "When a plan requires a 5-seat minimum, every vacant slot represents direct waste. Consider a 2-person studio buying a paid plan on annual billing: Everhour Team ($8.50/seat, min 5) charges $42.50/mo ($510/yr) instead of $17/mo—3 unused seats add $25.50/mo ($306/yr) in dead spend. On Scoro Core ($17/seat, min 5), that same 2-person studio pays $85/mo ($1,020/yr) instead of $34/mo, wasting $51/mo ($612/yr).",
+        "Move to a 3-person studio and the distortion remains steep. Everhour still bills $42.50/mo ($510/yr), wasting 2 seats worth $17/mo ($204/yr) and raising the effective rate to $14.17 per active person. Scoro bills $85/mo ($1,020/yr), wasting $34/mo ($408/yr) for an effective rate of $28.33 per active person. Meanwhile, Harvest Teams ($9/seat, zero minimum) bills $27/mo ($324/yr)—$15.50/mo ($186/yr) less than Everhour. Lower-floor plans reduce the sting: Hubstaff Starter ($4.99, min 2) starts at $9.98/mo ($119.76/yr), while Rize Team ($39.99 monthly, min 2) starts at $79.98/mo ($959.76/yr). ActiveCollab avoids unused-seat waste for 3 people with its $12.50/mo annual 3-seat bundle."
+      ],
+      "bullets": [
+        "1-person solo operator paying a paid minimum floor: Hubstaff $9.98/mo ($119.76/yr); ActiveCollab 3-seat bundle $12.50/mo ($150/yr); Everhour $42.50/mo ($510/yr); Rize Team $79.98/mo ($959.76/yr); Scoro $85/mo ($1,020/yr).",
+        "Add-on minimums count too: Time Doctor Standard ($12/user annual / $14 monthly) has no base minimum, yet its Data & Security add-on costs $3/user with a 15-user minimum—a $45/mo ($540/yr) extra floor even for a 6-person team.",
+        "Zero-minimum alternatives for 3 staff (annual): WebWork Tracker or TimeCamp $11.97/mo ($143.64/yr); My Hours $12/mo ($144/yr); TrackingTime or Apploye $13.50/mo ($162/yr); Paymo Starter $17.70/mo ($212.40/yr)."
+      ]
+    },
+    {
+      "heading": "Paid Viewer Seats vs. Free Client Guests (10-Staff Math)",
+      "paragraphs": [
+        "Invite just 4 read-only clients, executives, or finance approvers into a 10-person agency workspace, and your bill jumps by 40% on paid-viewer platforms. On TimeMerlin's verified 2026 rates, tools that charge the full seat price for extra viewers include Harvest ($9), Everhour ($8.50), Time Doctor ($12), Timely ($9), Productive ($10), Scoro ($17), actiTIME ($6), My Hours ($4), TimeCamp ($3.99), TMetric ($7), DeskTime ($6.42), Beebole ($9), Clockodo ($9.50), Timeneye ($7), Timing ($11), Hubstaff ($4.99), Rize ($39.99), WebWork Tracker ($3.99), and Apploye ($4.50).",
+        "Those 4 extra viewers cost $34/mo ($408/yr) on Everhour, $36/mo ($432/yr) on Harvest, $48/mo ($576/yr) on Time Doctor, and $68/mo ($816/yr) on Scoro. By contrast, free-guest tools charge $0 for non-tracking client viewers: TrackingTime ($4.50), Paymo ($5.90), Float ($7 per scheduled resource), Runn ($7 per scheduled resource), Bonsai ($9), Toggl Track ($9), Avaza ($9.96), ActiveCollab ($10 Pro), Tick ($49/mo flat for 30 projects), ProofHub ($89/mo flat), Basecamp ($79/mo up to 10 users), Clockify ($0 core), Kimai ($0 OSS), and solidtime ($0 OSS)."
+      ],
+      "bullets": [
+        "10 staff + 4 viewers, annual paid-viewer bills: My Hours $56/mo ($672/yr); TimeCamp/WebWork $55.86/mo ($670.32/yr); Apploye $63/mo ($756/yr); actiTIME $84/mo ($1,008/yr); Everhour $119/mo ($1,428/yr); Harvest $126/mo ($1,512/yr); Productive $140/mo ($1,680/yr); Time Doctor $168/mo ($2,016/yr); Scoro $238/mo ($2,856/yr).",
+        "10 staff + 4 viewers, annual free-guest bills: Clockify core $0; TrackingTime $45/mo ($540/yr); Tick 30 Projects $49/mo ($588/yr); Paymo $59/mo ($708/yr); Float or Runn $70/mo ($840/yr); Basecamp Pro $79/mo ($948/yr); ProofHub flat $89/mo ($1,068/yr); Bonsai or Toggl Track $90/mo ($1,080/yr); ActiveCollab Pro $100/mo ($1,200/yr).",
+        "10 staff + 6 viewers example: Time Doctor bills 16 seats at $12 = $192/mo ($2,304/yr), while TrackingTime bills 10 staff seats at $4.50 = $45/mo ($540/yr)—a $147/mo ($1,764/yr) spread."
+      ]
+    },
+    {
+      "heading": "Scaling Crossovers: 20 to 50 Staff with Client Portals",
+      "paragraphs": [
+        "At 20 staff and 10 external clients, paid-viewer billing turns modest seat prices into substantial annual lines. Harvest ($9) reaches 30 billed seats = $270/mo ($3,240/yr); Everhour ($8.50) hits $255/mo ($3,060/yr); Time Doctor ($12) hits $360/mo ($4,320/yr); Scoro Core ($17) hits $510/mo ($6,120/yr). Over the same team and client load, free-guest tools stay far leaner: TrackingTime is $90/mo ($1,080/yr), Float or Runn is $140/mo ($1,680/yr), ActiveCollab Pro is $200/mo ($2,400/yr), and ProofHub Ultimate Control stays flat at $89/mo ($1,068/yr)—saving $2,172/yr versus Harvest, $3,252/yr versus Time Doctor, and $5,052/yr versus Scoro.",
+        "By 50 staff and 20 viewers, the gap becomes a full software line item. Harvest bills 70 seats at $9 = $630/mo ($7,560/yr), Everhour bills $595/mo ($7,140/yr), Time Doctor bills $840/mo ($10,080/yr), and Scoro Core bills $1,190/mo ($14,280/yr). Even Basecamp Pro Unlimited ($329/mo flat, $3,948/yr) undercuts every paid-viewer platform here, while ProofHub flat ($89/mo, $1,068/yr) saves $6,492/yr versus Harvest, $9,012/yr versus Time Doctor, and $13,212/yr versus Scoro. Note that ProofHub and Basecamp exclude built-in invoicing, so verify whether you already invoice clients in an accounting tool before switching."
+      ],
+      "bullets": [
+        "20 staff + 10 viewers (annual): ProofHub $1,068/yr; TrackingTime $1,080/yr; Float/Runn $1,680/yr; ActiveCollab $2,400/yr; Everhour $3,060/yr; Harvest $3,240/yr; Basecamp Unlimited $3,948/yr; Time Doctor $4,320/yr; Scoro $6,120/yr.",
+        "50 staff + 20 viewers (annual): ProofHub $1,068/yr; TrackingTime $2,700/yr; Basecamp Unlimited $3,948/yr; Float/Runn $4,200/yr; ActiveCollab $6,000/yr; Everhour $7,140/yr; Harvest $7,560/yr; Time Doctor $10,080/yr; Scoro $14,280/yr.",
+        "Scheduled vs. non-scheduled seats: Resource planners like Float ($7) and Runn ($7) only charge for scheduled resources; executives and client observers who never appear on the schedule cost $0."
+      ]
+    },
+    {
+      "heading": "Pre-Purchase Audit Checklist for Operations & Finance",
+      "paragraphs": [
+        "Before approving any annual order form, send these six direct verification questions to the vendor or confirm them directly on the live pricing terms. Written answers eliminate surprise mid-year true-up invoices."
+      ],
+      "bullets": [
+        "Seat minimums: Does the plan or chosen add-on enforce a minimum paid seat count (such as Everhour/Scoro min 5, Hubstaff/Rize min 2, or Time Doctor's 15-user Data & Security add-on floor)?",
+        "External client and guest permissions: Can clients view approved hours, progress, or reports with a $0 guest seat, or does every login count as a full paid user?",
+        "Internal approvers and finance viewers: Do partners, bookkeepers, or HR reviewers who never start timers still consume paid licenses?",
+        "Scheduled resource definitions: In capacity tools like Float or Runn, verify which internal roles (contractors, part-time advisors, ops managers) must be marked as scheduled versus free viewers.",
+        "Annual vs. monthly billing and mid-year additions: Confirm the exact monthly rate if flexibility matters (e.g., Apploye $7 monthly vs $4.50 annual; TrackingTime $6 vs $4.50; ProofHub $99 vs $89) and how prorated seats are billed if headcount spikes for a 3-month project.",
+        "Plan caps and invoicing extras: Check user ceilings (Timely Starter caps at 5 users; Basecamp Pro caps at 10; ProofHub Ultimate caps at 100) and whether invoicing or approvals require stepping up from a $0 free tier (Clockify Standard $5.49 annual / $6.99 monthly) or buying a separate tool."
+      ]
+    }
+  ],
+  "disclaimer": "All vendor rates, minimum-seat rules, and viewer-seat classifications reflect publicly published USD pricing verified on 2026-12-20 in the TimeMerlin catalog and may change without notice. These comparisons are for internal agency budgeting reference only and do not constitute payroll tax, labor-law, or legal advice."
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "time-tracking-pricing-models-2026",
+  "title": "2026 工时追踪软件计费方式与真实成本拆解",
+  "summary": "结合 2026 年实测公开费率，对比按席位、最低席位、固定封顶与开源自建四类计费方式的真实账单。",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "2026 年主流四类计费方式",
+      "paragraphs": [
+        "截至 2026-12-20，TimeMerlin 收录的 157 款工时追踪工具中，有 48 款公开了可核实的费率。这 48 款产品大致分为四类计费方式，团队从 3 人扩到 50 人时，各类账单的涨幅差异很大。",
+        "只看网页标出的最低单价容易算错年度预算。大多数厂商默认按年付展示折后价：公开年付折扣从 10%（Toggl Track、ProofHub）、20%（Harvest、Paymo、My Hours、Float、WebWork Tracker），一直到 25%（TrackingTime、Bonsai）、27%（TimeCamp）和 36%（Apploye）。下单前先确认单价是否要求一次付满一年。"
+      ],
+      "bullets": [
+        "按席位订阅（21 款）：费用随使用人数线性增长，入门年付单价从 $3.99/人/月（WebWork Tracker、TimeCamp）到 $12/人/月（Time Doctor）。",
+        "最低席位或打包起步（6 款）：即使实际人数很少也要按起售人数付钱，包括 Everhour（最少 5 人）、Scoro（最少 5 人）、Hubstaff（最少 2 人）、Rize（最少 2 人）、ActiveCollab（3 人打包 $12.50/月）以及 Productive（官网按 10 人年付 $100/月报价）。",
+        "固定封顶或基础免费不限人（4 款）：在上限人数内只收固定月费，或基础计时永久免费，包括 ProofHub、Basecamp、Tick 与 Clockify。",
+        "开源自建（17 款）：软件授权费为 $0，人数与查看者不限，如 Kimai 与 solidtime（均为 AGPL-3.0），但团队需要自己承担服务器和维护时间。"
+      ]
+    },
+    {
+      "heading": "按席位订阅：价格带、年付差额与功能分界",
+      "paragraphs": [
+        "按年付计算的入门席位价分为三个常见区间。低价档在 $3.99–$4.50/人/月：WebWork Tracker（$3.99）、TimeCamp（年付 $3.99，月付 $5.49）、My Hours（$4.00）、Apploye（年付 $4.50，月付 $7.00）以及 TrackingTime（年付 $4.50，月付 $6.00）。中价档在 $5.90–$9.96/人/月：Paymo（$5.90）、actiTIME（$6.00）、DeskTime（$6.42，不含增值税）、Float（$7.00）、Runn（$7.00，按 50 名排期资源 $350/月报价）、TMetric（$7.00）、Timeneye（$7.00）、Harvest（$9.00）、Toggl Track（$9.00）、Timely（Starter $9.00，最多 5 人）、Bonsai（$9.00）、Beebole（$9.00）、Clockodo（$9.50）与 Avaza（$9.96）。桌面自动记录或监管档则到 $11.00（Timing Professional）和年付 $12.00 / 月付 $14.00（Time Doctor Standard）。",
+        "对于 10 人团队（无外部查看账号，按年付），上述三个价格带对应每年 $478.80（WebWork Tracker 或 TimeCamp）到 $1,080（Harvest、Toggl Track、Bonsai 或 Beebole），再到 $1,440（Time Doctor Standard）。人数扩到 25 人时，Harvest 升至 $225/月（$2,700/年），actiTIME 为 $150/月（$1,800/年）；如果团队需要在 Clockify 免费版之外开通审批与开票，按 Standard 年付 $5.49/人/月计算是 $137.25/月（$1,647/年）。",
+        "另有两处容易让实际开支超出入门价。第一是免费人数上限很低：Harvest、Paymo 和 Clockodo 只免 1 人，TMetric 免 2 人，Toggl Track 免 5 人。第二是入门档未必带开票功能：Harvest、My Hours、Paymo、actiTIME、TimeCamp、TMetric、DeskTime、Bonsai、Avaza、Apploye 和 WebWork Tracker 已含开票；Toggl Track、Timely、Time Doctor、Float、Runn、Timing、Beebole、Clockodo 和 Timeneye 则需要另配开票软件或升级套餐。此外 Timely 的 $9 Starter 档只支持最多 5 人，超过 5 人需升到 Premium（$16/人/月）或 Unlimited（$22/人/月），且仅提供年付。"
+      ],
+      "bullets": [
+        "10 人团队月付对比年付差额：Apploye 月付 $70 对比年付 $45（年省 $300）；TimeCamp $54.90 对比 $39.90（年省 $180）；TrackingTime $60 对比 $45（年省 $180）；Time Doctor $140 对比 $120（年省 $240）。",
+        "Clockify Standard 月付对比年付：月付 $6.99/人/月（10 人 $69.90/月），年付 $5.49/人/月（10 人 $54.90/月），年省 $180。",
+        "常见高阶档单价：Toggl Track Premium 为 $16/人/月（年付）；Runn Pro 按 50 名资源 $550/月（合 $11/人）；Scoro Growth 为 $29、Performance 为 $57/人/月（年付）；Productive Professional 为 $25/人/月（年付）。"
+      ]
+    },
+    {
+      "heading": "最低付费席位与打包起步费",
+      "paragraphs": [
+        "带有最低席位要求的套餐，哪怕团队只有 2 到 3 人，也要按起售人数交费。这对小工作室很不划算。以 Everhour Team 为例（年付 $8.50/人/月，最少 5 席），3 人工作室每月实付 $42.50（$510/年），折合每人 $14.17/月。同样 3 个人选 Harvest Teams（$9/人/月，无最低人数），每月只需 $27（$324/年）。Harvest 标价更高，但一年反而少花 $186。",
+        "在项目资源管理与 AI 计时工具里，起步门槛更高。Scoro Core（年付 $17/人/月，最少 5 人）起价就是 $85/月（$1,020/年），3 人团队折合每人 $28.33/月。Rize Team（月付 $39.99/人/月，最少 2 人，每席含 2,000 点 AI 额度）起价 $79.98/月（$959.76/年），3 人要付 $119.97/月（$1,439.64/年）。相比之下，Hubstaff Starter（年付 $4.99/人/月，最少 2 人）起价 $9.98/月（$119.76/年），3 人实付 $14.97/月（$179.64/年）。ActiveCollab 则反过来给了小团队打包价：3 人年付 $12.50/月，超过 3 人后按 Pro $10/人/月计算。"
+      ],
+      "bullets": [
+        "3 人工作室（年付，无外部查看账号）：WebWork Tracker / TimeCamp 为 $11.97/月（$143.64/年）；My Hours 为 $12/月（$144/年）；ActiveCollab 3 人打包价 $12.50/月（$150/年）；TrackingTime / Apploye 为 $13.50/月（$162/年）。",
+        "同为 3 人工作室的高档位账单：Hubstaff Starter 为 $14.97/月（$179.64/年）；Paymo Starter 为 $17.70/月（$212.40/年）；Harvest Teams 为 $27/月（$324/年）；Everhour Team（按 5 席计）为 $42.50/月（$510/年）；Scoro Core（按 5 席计）为 $85/月（$1,020/年）。",
+        "Productive 提示：Essential 公开按 10 人年付 $100/月报价（折合 $10/人/月），如果团队不足 10 人，签约前务必向销售书面确认实际起售人数。"
+      ]
+    },
+    {
+      "heading": "固定封顶、按项目计费与基础免费不限人",
+      "paragraphs": [
+        "固定封顶方案把软件费用和人数拆开。ProofHub Ultimate Control 最多支持 100 人，年付固定 $89/月（月付 $99/月，年付省 $120）；Essential 档年付 $45/月（月付 $50/月）。Basecamp 提供 Pro（$79/月，最多 10 人）和 Pro Unlimited（$329/月，不限人数）。Tick 则按在办项目数量收费：10 个项目 $19/月，30 个项目 $49/月，60 个项目 $79/月，不限项目 $149/月。",
+        "就算没有外部客户账号，按席位计费的工具也很快超过 ProofHub 每月 $89 的封顶价。按年付算：Scoro Core（$17）在第 6 人超过（$102/月），Time Doctor（$12）在第 8 人超过（$96/月），Harvest（$9）在第 10 人超过（$90/月），Float 或 Runn（$7）在第 13 人超过（$91/月），actiTIME（$6）在第 15 人超过（$90/月），WebWork Tracker（$3.99）在第 23 人超过（$91.77/月）。到了 50 人时，ProofHub 仍是 $89/月（$1,068/年），Basecamp Pro Unlimited 为 $329/月（$3,948/年），而 Harvest 为 $450/月（$5,400/年），Time Doctor 为 $600/月（$7,200/年），Scoro Core 高达 $850/月（$10,200/年）。",
+        "Clockify 属于另一类：基础工时记录永久 $0 且不限人数，只有需要审批与开票时才转入付费版（Standard 年付 $5.49/人/月，月付 $6.99/人/月）。同时要注意，ProofHub、Basecamp 与 Tick 公开的基础方案均不自带开票模块，对比总价时需算入已有财务开票软件的开支。"
+      ],
+      "bullets": [
+        "对比 Basecamp Pro Unlimited（$329/月，无查看账号，年付）的反超人数：Scoro Core 在 20 人反超（$340/月），Time Doctor 在 28 人（$336/月），Harvest 在 37 人（$333/月），Float/Runn 在 48 人（$336/月），actiTIME 在 55 人（$330/月），WebWork Tracker 在 83 人（$331.17/月）。",
+        "actiTIME 大规模选项：除年付 $6/人/月外，大规模客户可降至 $5/人/月，或选 $1,250/月不限人数封顶价，以及一次性 $120/人的自部署授权。",
+        "一次性买断回本周期：以云端年付 $6/人/月（$72/人/年）对比一次性 $120/人，授权费在 20 个月持平（10 人用满 24 个月：自部署授权 $1,200，云端 $1,440，未含自备服务器费）。"
+      ]
+    },
+    {
+      "heading": "开源自建与不同规模的选型建议",
+      "paragraphs": [
+        "如果代理机构有内部运维人员，或者总人数达到 30–50 人以上，开源自建能把软件授权费降为 $0，人数和外部查看账号均无上限。TimeMerlin 目录中，Kimai（5,224 个 GitHub 星标，2026-12-20 更新）与 solidtime（9,188 个 GitHub 星标，2026-12-17 更新）均采用 AGPL-3.0 协议。需要提前留出服务器与运维工时预算，例如每月 $15–$50 的常规云主机费用及定期备份升级人力（仅作预算示例，非厂商报价）。",
+        "选型时应围绕真实人数、客户查看需求以及是否自带开票来测算总账，不要只看卡片上的单一入门单价。"
+      ],
+      "bullets": [
+        "1–5 人团队：优先使用免费档（Toggl Track 最多 5 人、Clockify 基础不限人、Harvest/Paymo/Clockodo 1 人免费）或无门槛席位（My Hours $4、Paymo $5.90、ActiveCollab 3 人打包 $12.50/月），避免为 5 人起步门槛多交空席位费。",
+        "6–15 人团队：重点对比免费访客方案（TrackingTime $4.50、Paymo $5.90、Float/Runn $7、Bonsai $9、ActiveCollab $10）；若经常需要给客户开查看权限，把 ProofHub 的 $89/月封顶价一并纳入比较。",
+        "16–50 人团队：续费按席位云端合同前，先拿固定封顶方案（ProofHub $89/月、Basecamp Pro Unlimited $329/月、Tick $49–$149/月按项目数计）做全年总价对比。",
+        "50 人以上且有技术团队：把现有云端续费账单与大客户封顶套餐（如 actiTIME $1,250/月不限人）以及 Kimai、solidtime 自建成本放在一张表里核算。"
+      ]
+    }
+  ],
+  "disclaimer": "文中所有厂商费率均为 2026-12-20 在 TimeMerlin 目录核实的公开美元报价，厂商可能随时调整；自建云主机费用仅作示例参考。本指南仅供代理机构内部预算测算使用，不构成薪酬税务、劳动法规或法律建议。"
+}

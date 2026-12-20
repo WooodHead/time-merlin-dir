@@ -1,0 +1,112 @@
+{
+  "slug": "self-hosted-time-trackers-kimai-solidtime-tco",
+  "title": "Self-Hosted Time Trackers: Kimai, solidtime & Invoice Ninja TCO",
+  "summary": "Compare verified GitHub stars, software licenses (AGPL-3.0, Elastic-2.0, MPL-2.0, MIT, LGPL-3.0, GPL-2.0, GPL-3.0, BSL-1.1), illustrative VPS and maintenance overhead, and break-even headcount against $9/seat SaaS.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "Why $0 License Fees Do Not Equal $0 Total Cost",
+      "paragraphs": [
+        "Open-source time trackers remove per-seat subscription charges, which looks attractive once an agency grows past a small team. However, the real bill for self-hosting combines server hosting, automated off-site backups, email delivery, domain renewal, initial deployment labor, and monthly security patching.",
+        "This guide pairs verified repository data from the TimeMerlin catalog (checked 2026-12-20 across 157 tools, including 17 open-source entries) with clearly labeled illustrative hosting and maintenance estimates. Use the tables below to test when self-hosting beats per-seat SaaS plans such as Harvest ($9/seat/mo annual) or Toggl Track ($9/user/mo annual)."
+      ],
+      "bullets": [
+        "Verified license fees: $0 across all cataloged self-hosted open-source repositories, regardless of staff or client viewer count.",
+        "Excluded archived repository: traggo/server was intentionally excluded from the TimeMerlin catalog because its GitHub repository is archived.",
+        "Catalog coverage note: Leantime is not included in the current 157-tool catalog snapshot checked on 2026-12-20, so no star count or license is listed for it here; verify its repository directly before shortlisting.",
+        "Maintenance caution: Crater (crater-invoice-inc/crater, 8,364 stars, AGPL-3.0) remains listed in the catalog for reference, but its last recorded repository update is 2024-08-10, making active alternatives safer for long-term deployments."
+      ]
+    },
+    {
+      "heading": "Verified Open-Source Catalog & License Matrix (Checked 2026-12-20)",
+      "paragraphs": [
+        "Every star count, repository owner, license identifier, and last-updated date below comes directly from the TimeMerlin catalog checked on 2026-12-20. Agencies should pair popularity with license terms, especially when modifying source code or exposing modified builds to external clients."
+      ],
+      "bullets": [
+        "Kimai (kimai/kimai) — 5,224 GitHub stars | AGPL-3.0 | updated 2026-12-20. Mature agency and consulting time tracker with multi-user timesheets, billing rates, and invoicing workflows.",
+        "solidtime (solidtime-io/solidtime) — 9,188 GitHub stars | AGPL-3.0 | updated 2026-12-17. Modern self-hosted tracker built specifically for freelancers and agencies tracking clients, projects, tasks, and billing.",
+        "Invoice Ninja (invoiceninja/invoiceninja) — 10,757 GitHub stars | Elastic-2.0 | updated 2026-12-18. Client invoicing and billing platform often paired with dedicated timers or used directly for task-to-invoice flows.",
+        "ActivityWatch (ActivityWatch/activitywatch) — 20,146 GitHub stars | MPL-2.0 | updated 2026-12-19. Automated, privacy-first local desktop tracker for individual app and window activity rather than centralized agency billing.",
+        "Wakapi (muety/wakapi) — 4,491 GitHub stars | MIT | updated 2026-12-19. Self-hosted coding time backend for engineering teams tracking editor activity by project.",
+        "Super Productivity (johannesjo/super-productivity) — 24,800 GitHub stars | MIT | updated 2026-12-20. Personal task list and time-blocking desktop/web app suited for individual contributors.",
+        "Timewarrior (GothenburgBitFactory/timewarrior) — 1,679 GitHub stars | MIT | updated 2026-12-04. Command-line time tracking utility aimed at terminal-first developers and solo consultants.",
+        "TimeTagger (almarklein/timetagger) — 1,822 GitHub stars | GPL-3.0 | updated 2026-11-16. Lightweight visual timeline tracker with reporting for solo operators and small studios.",
+        "ERPNext (frappe/erpnext) — 42,302 GitHub stars | GPL-3.0 | updated 2026-12-20. Full ERP suite covering timesheets, projects, accounting, and billing, with higher setup and administration effort.",
+        "Odoo (odoo/odoo) — 56,592 GitHub stars | LGPL-3.0 | updated 2026-12-20. Broad business suite offering project and timesheet modules alongside CRM and accounting.",
+        "Redmine (redmine/redmine) — 6,118 GitHub stars | GPL-2.0 | updated 2026-12-19. Classic issue tracking and project time logging system popular in software shops.",
+        "OpenProject (opf/openproject) — 18,471 GitHub stars | GPL-3.0 | updated 2026-12-20. Project management platform supporting classic, agile, and hybrid schedules with built-in time tracking.",
+        "Plane (makeplane/plane) — 64,452 GitHub stars | AGPL-3.0 | updated 2026-12-19. Modern project planning workspace with wiki and issue workflows.",
+        "Akaunting (akaunting/akaunting) — 10,396 GitHub stars | BSL-1.1 | updated 2026-12-18. Open-source-available small-business accounting and invoicing tool for tracking expenses and sending invoices."
+      ]
+    },
+    {
+      "heading": "What Each License Means for Agency Procurement",
+      "paragraphs": [
+        "Most agencies that simply run unmodified self-hosted software internally can adopt any of the licenses above without releasing internal client data. Legal review matters most if you customize the codebase, resell hosted access to clients, or bundle the software into your own commercial product."
+      ],
+      "bullets": [
+        "MIT (Wakapi, Super Productivity, Timewarrior): Most permissive. Allows internal use, modification, and commercial redistribution with attribution.",
+        "MPL-2.0 (ActivityWatch): File-level copyleft. Internal use is unrestricted; modifications to MPL-covered source files must remain available if distributed.",
+        "LGPL-3.0 (Odoo) and GPL-2.0 (Redmine) and GPL-3.0 (ERPNext, OpenProject, TimeTagger): Strong copyleft when distributing modified binaries or plugins. Internal agency hosting does not trigger redistribution.",
+        "AGPL-3.0 (Kimai, solidtime, Plane): Network copyleft. If you modify the application and let external clients or users interact with the modified version over a network, you must offer them the modified source code.",
+        "Elastic-2.0 (Invoice Ninja): Source-available license permitting free internal self-hosting and modification, while restricting offering the software itself as a competing hosted SaaS service.",
+        "BSL-1.1 (Akaunting): Business Source License allowing internal self-hosting under vendor conditions, with commercial restrictions that require reading the vendor license grant carefully before redistribution or multi-tenant resale."
+      ]
+    },
+    {
+      "heading": "Illustrative Self-Hosting Cost Model (VPS, Backups & Admin Time)",
+      "paragraphs": [
+        "The figures below are illustrative planning estimates, not published vendor quotes. Actual cloud bills and hourly engineering costs vary by region, compliance rules, and whether an agency already runs Docker servers for client work."
+      ],
+      "bullets": [
+        "Scenario A — Lean self-hosted (internal admin handles upkeep): $15/mo VPS (2 vCPU, 4 GB RAM, block storage) + $5/mo automated off-site backups and snapshots + $5/mo transactional SMTP and domain/TLS renewal = $25/mo ($300/yr) infrastructure subtotal.",
+        "Scenario A labor overhead (illustrative): 2 hours/month at $75/hr blended internal cost = $150/mo ($1,800/yr) for updates, security patches, and backup verification. Recurring total: $175/mo ($2,100/yr).",
+        "Scenario A one-time setup (illustrative): 8 hours at $75/hr = $600 for Docker setup, reverse proxy, TLS, email alerts, backup restore test, and initial user import. Year 1 total: $2,700. Year 2+ steady state: $2,100/yr.",
+        "Scenario B — Hardened agency setup (higher uptime, staging tests, senior DevOps or contractor): $45/mo VPS plus managed or larger database node + $20/mo encrypted off-site backups, uptime monitoring, and SMTP = $65/mo ($780/yr) infrastructure subtotal.",
+        "Scenario B labor overhead (illustrative): 4 hours/month at $100/hr = $400/mo ($4,800/yr). Recurring total: $465/mo ($5,580/yr). One-time setup: 16 hours at $100/hr = $1,600. Year 1 total: $7,180. Year 2+ steady state: $5,580/yr.",
+        "Scenario C — Cash infrastructure only ($0 valued admin time): $25/mo ($300/yr). Only realistic for solo founders or teams with spare non-billable DevOps capacity; most client-billing agencies lose money if they ignore billable hours spent patching servers."
+      ]
+    },
+    {
+      "heading": "Break-Even Headcount Math vs $9/Seat SaaS & Other Benchmarks",
+      "paragraphs": [
+        "Using catalog-verified annual rates as of 2026-12-20, Harvest Teams costs $9/seat/mo annual ($108/seat/yr; includes invoicing, 1 seat free, and charges $9/viewer/mo for read-only viewers). Toggl Track Starter also costs $9/user/mo annual ($108/user/yr; free up to 5 users, unlimited free viewers, no built-in invoicing). Compare those linear bills against fixed self-hosted overhead to find your break-even point."
+      ],
+      "bullets": [
+        "Lean steady state ($2,100/yr) vs $9/seat SaaS ($108/seat/yr): $2,100 / $108 = 19.44, so break-even lands at 20 staff seats (20 × $9 = $180/mo or $2,160/yr).",
+        "Lean Year 1 including $600 setup ($2,700/yr) vs $9/seat SaaS: exact break-even at 25 staff seats ($2,700/yr); net savings start at 26 seats ($2,808/yr, saving $108 in Year 1).",
+        "Hardened steady state ($5,580/yr) vs $9/seat SaaS: $5,580 / $108 = 51.67, so break-even lands at 52 staff seats ($468/mo or $5,616/yr).",
+        "Hardened Year 1 including $1,600 setup ($7,180/yr) vs $9/seat SaaS: $7,180 / $108 = 66.48, so break-even lands at 67 staff seats ($7,236/yr).",
+        "Paid client viewer multiplier (Harvest): If a 10-staff agency adds 10 client viewer accounts in Harvest, total billed seats reach 20 ($180/mo or $2,160/yr), hitting the Lean steady-state break-even at only 10 tracked staff because Kimai and solidtime do not charge per viewer.",
+        "Comparison vs lower-cost SaaS: Against actiTIME Cloud Paid ($6/user/mo annual = $72/yr; note self-hosted license option is $120/user one-time), Lean steady state breaks even at 30 staff seats ($2,160/yr). Against Clockify Standard ($5.49/user/mo annual = $65.88/yr; Core tracking is $0 unlimited), Lean steady state breaks even at 32 staff seats ($2,108.16/yr).",
+        "Comparison vs flat-cap SaaS: ProofHub Ultimate Control ($89/mo flat annual = $1,068/yr for up to 100 users, no built-in invoicing) remains cheaper in recurring cash than the $2,100/yr Lean self-hosted estimate all the way to 100 users, though self-hosting still wins on data ownership and built-in billing.",
+        "Comparison vs agency PSA tiers: Against Scoro Core ($17/user/mo annual = $204/yr, min 5 seats) or Productive Professional ($25/user/mo annual = $300/yr), Lean steady state breaks even at 11 seats vs $17/mo ($2,244/yr) and 7 seats vs $25/mo ($2,100/yr). Note that Kimai or solidtime alone do not replace full resource forecasting without pairing PM or ERP tools."
+      ]
+    },
+    {
+      "heading": "Choosing the Right Open-Source Stack by Agency Size",
+      "paragraphs": [
+        "Pick the simplest tool that matches how your team actually bills clients. Over-building on a full ERP suite often consumes more maintenance hours than any license savings it generates."
+      ],
+      "bullets": [
+        "Solo to 10 staff (no dedicated ops): Start with Toggl Track free (up to 5 users), Clockify free (unlimited users), or a low-cost per-seat plan. Only self-host Kimai or solidtime if client confidentiality rules forbid third-party SaaS or you already manage servers daily.",
+        "10 to 25 staff with many external clients: Evaluate Kimai (5,224 stars, AGPL-3.0) or solidtime (9,188 stars, AGPL-3.0), optionally paired with Invoice Ninja (10,757 stars, Elastic-2.0) for client portals and invoices. Include paid viewer fees in your SaaS comparison.",
+        "25 to 60+ staff with internal DevOps: Self-hosting Kimai or solidtime reaches clear steady-state savings under Scenario A and approaches break-even under Scenario B. Standardize container upgrades, automated backup restore drills, and SSO before onboarding every department.",
+        "Engineering-led shops wanting automatic signals: Pair ActivityWatch (20,146 stars, MPL-2.0) or Wakapi (4,491 stars, MIT) strictly as personal time-recall aids, never as sole client-billing truth without human review and approval."
+      ]
+    },
+    {
+      "heading": "Operational Checklist Before Self-Hosting",
+      "paragraphs": [
+        "Before canceling any SaaS subscription, verify that your internal team can own every non-feature task a vendor normally handles behind the scenes."
+      ],
+      "bullets": [
+        "Backup restore drill: Prove an encrypted off-site database backup can be restored to a clean server in under 60 minutes.",
+        "Upgrade owner: Assign one named primary engineer and one backup owner to apply security patches and database migrations.",
+        "Email delivery and reminders: Configure authenticated SMTP (SPF/DKIM) so weekly timesheet reminders and client invoices do not land in spam.",
+        "Export portability: Confirm CSV/PDF invoice and timesheet exports work reliably in case you migrate back to SaaS later."
+      ]
+    }
+  ],
+  "disclaimer": "Budgeting and software-selection reference only: GitHub stars and license identifiers were checked on 2026-12-20, while VPS hosting, backup, and engineering labor costs are illustrative estimates. Nothing here constitutes legal advice on open-source licensing, payroll tax guidance, or labor-law compliance."
+}

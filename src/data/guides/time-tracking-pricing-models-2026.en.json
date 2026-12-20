@@ -1,0 +1,73 @@
+{
+  "slug": "time-tracking-pricing-models-2026",
+  "title": "Time Tracking Pricing Models Explained (2026 Agency Guide)",
+  "summary": "Compare per-seat, seat-minimum, flat-cap, and open-source self-hosted time trackers using live-verified 2026 USD vendor rates.",
+  "updatedAt": "2026-12-20",
+  "sections": [
+    {
+      "heading": "The Four Pricing Models in 2026",
+      "paragraphs": [
+        "Across 157 time tracking tools tracked in TimeMerlin, 48 publish clear, verifiable pricing models as of 2026-12-20. Those 48 tools fall into four distinct billing structures that behave very differently as an agency grows from 3 freelancers to 50 full-time staff.",
+        "Comparing headline monthly numbers side by side without separating these four models leads to bad annual budgets. Most vendors also quote discounted annual billing upfront—published savings range from 10% (Toggl Track, ProofHub) and 20% (Harvest, Paymo, My Hours, Float, WebWork Tracker) up to 25% (TrackingTime, Bonsai), 27% (TimeCamp), and 36% (Apploye). Always verify whether a rate assumes an annual commitment."
+      ],
+      "bullets": [
+        "Per-seat SaaS (21 tools): Linear cost per active user, spanning $3.99/user/mo (WebWork Tracker, TimeCamp) to $12/user/mo (Time Doctor) on entry annual tiers.",
+        "Seat-minimum or bundled-seat tiers (6 tools): Requires paying for a minimum headcount or starter block, including Everhour (min 5), Scoro (min 5), Hubstaff (min 2), Rize (min 2), ActiveCollab (3-seat bundle at $12.50/mo), and Productive (published as $100/mo for 10 users annual).",
+        "Flat-cap or free-unlimited plans (4 tools): Charges one fixed fee regardless of headcount inside a tier cap, or $0 core tracking (ProofHub, Basecamp, Tick, and Clockify).",
+        "Self-hosted open-source software (17 tools): $0 license cost with unlimited users and viewers, such as Kimai and solidtime (both AGPL-3.0), while your team covers hosting and maintenance."
+      ]
+    },
+    {
+      "heading": "Per-Seat SaaS: Real Annual Tiers and Feature Cutoffs",
+      "paragraphs": [
+        "Entry per-seat pricing splits into three practical bands on annual billing. Budget timers cover basic timesheets and billable rates at $3.99 to $4.50/user/mo: WebWork Tracker ($3.99), TimeCamp ($3.99 annual / $5.49 monthly), My Hours ($4.00), Apploye ($4.50 annual / $7.00 monthly), and TrackingTime ($4.50 annual / $6.00 monthly). Mid-market agency tools sit at $5.90 to $9.96/user/mo: Paymo ($5.90), actiTIME ($6.00), DeskTime ($6.42, excl. VAT), Float ($7.00), Runn ($7.00, published as $350/mo for 50 resources), TMetric ($7.00), Timeneye ($7.00), Harvest ($9.00), Toggl Track ($9.00), Timely ($9.00 Starter, capped at 5 users), Bonsai ($9.00), Beebole ($9.00), Clockodo ($9.50), and Avaza ($9.96). Specialist desktop or monitoring tiers reach $11.00 (Timing Professional) and $12.00 annual / $14.00 monthly (Time Doctor Standard).",
+        "For a 10-person agency billed annually with zero external viewers, those bands translate directly to $478.80/yr (WebWork Tracker or TimeCamp) up to $1,080/yr (Harvest, Toggl Track, Bonsai, or Beebole) and $1,440/yr (Time Doctor Standard). Scale to 25 staff and Harvest reaches $225/mo ($2,700/yr), actiTIME reaches $150/mo ($1,800/yr), and Clockify Standard—when you need approvals and invoicing beyond the $0 core tier—comes to $137.25/mo ($1,647/yr) at $5.49/user/mo annual.",
+        "Two hidden tier cliffs often push agencies above the entry rate. First, free tiers cut off fast: Harvest, Paymo, and Clockodo allow 1 free user, TMetric allows 2, and Toggl Track allows 5. Second, invoicing is not universal on entry plans—Harvest, My Hours, Paymo, actiTIME, TimeCamp, TMetric, DeskTime, Bonsai, Avaza, Apploye, and WebWork Tracker include invoicing, whereas Toggl Track, Timely, Time Doctor, Float, Runn, Timing, Beebole, Clockodo, and Timeneye require a separate billing tool or higher plan. Timely also limits its $9 Starter plan to 5 users; larger teams step up to Premium ($16/user/mo) or Unlimited ($22/user/mo), billed yearly only."
+      ],
+      "bullets": [
+        "10 seats, monthly vs. annual billing gap: Apploye is $70/mo monthly vs $45/mo annual ($300/yr saved); TimeCamp is $54.90 vs $39.90 ($180/yr saved); TrackingTime is $60 vs $45 ($180/yr saved); Time Doctor is $140 vs $120 ($240/yr saved).",
+        "Clockify Standard monthly vs. annual: $6.99/user/mo monthly ($69.90 for 10 seats) vs $5.49/user/mo annual ($54.90 for 10 seats), saving $180/yr.",
+        "Upgrade tiers to verify before signing: Toggl Track Premium is $16/user/mo annual, Runn Pro is $550/mo for 50 resources ($11/resource), Scoro Growth is $29 and Performance is $57/user/mo annual, and Productive Professional is $25/user/mo annual."
+      ]
+    },
+    {
+      "heading": "Seat Minimums and Bundle Floors",
+      "paragraphs": [
+        "Seat-minimum plans protect vendor revenue from tiny teams by charging a fixed floor even if only 2 or 3 people log hours. This creates sharp distortion for boutique studios. On Everhour Team ($8.50/seat/mo annual, 5-seat minimum), a 3-person studio pays for 5 seats: $42.50/mo ($510/yr)—an effective cost of $14.17 per active person per month. That same 3-person studio pays $27/mo ($324/yr) on Harvest Teams ($9/seat, zero minimum), saving $15.50/mo ($186/yr) despite Harvest having the higher advertised seat rate.",
+        "The gap widens further on PSA and AI-powered tiers. Scoro Core ($17/user/mo annual, 5-seat minimum) sets an $85/mo ($1,020/yr) entry floor—$28.33 per active person for a 3-person shop. Rize Team ($39.99/seat/mo monthly, 2-seat minimum, 2,000 AI credits per seat) starts at $79.98/mo ($959.76/yr), while 3 people cost $119.97/mo ($1,439.64/yr). By contrast, Hubstaff Starter ($4.99/seat/mo annual, 2-seat minimum) starts at $9.98/mo ($119.76/yr) and scales normally at 3 seats ($14.97/mo, $179.64/yr). ActiveCollab flips the pattern with a discounted 3-seat small-team bundle at $12.50/mo annual before shifting to $10/user/mo on Pro."
+      ],
+      "bullets": [
+        "3-person studio (annual, 0 viewers): WebWork Tracker / TimeCamp $11.97/mo ($143.64/yr); My Hours $12/mo ($144/yr); ActiveCollab 3-seat bundle $12.50/mo ($150/yr); TrackingTime / Apploye $13.50/mo ($162/yr).",
+        "Same 3-person studio on higher tiers: Hubstaff Starter $14.97/mo ($179.64/yr); Paymo Starter $17.70/mo ($212.40/yr); Harvest Teams $27/mo ($324/yr); Everhour Team (min 5) $42.50/mo ($510/yr); Scoro Core (min 5) $85/mo ($1,020/yr).",
+        "Enterprise bundle note: Productive Essential is listed at $10/user/mo annual, published as $100/mo for 10 users. Confirm exact minimum seat clauses in writing before paying if your team has fewer than 10 billable staff."
+      ]
+    },
+    {
+      "heading": "Flat-Cap, Project-Cap, and Free-Unlimited Plans",
+      "paragraphs": [
+        "Flat-fee tools decouple your software bill from headcount. ProofHub Ultimate Control charges $89/mo billed annually ($99/mo monthly, saving $120/yr on annual billing) for up to 100 people, and ProofHub Essential is $45/mo annual ($50/mo monthly). Basecamp offers Pro at $79/mo for up to 10 users and Pro Unlimited at $329/mo flat with unlimited users. Tick bills by active project count rather than seats: $19/mo for 10 projects, $49/mo for 30 projects, $79/mo for 60 projects, and $149/mo unlimited.",
+        "Pure per-seat tools cross ProofHub's $89/mo flat rate surprisingly early, even before adding client viewers. On annual billing, Scoro Core ($17) crosses $89/mo at 6 staff ($102/mo), Time Doctor ($12) at 8 staff ($96/mo), Harvest ($9) at 10 staff ($90/mo), Float or Runn ($7) at 13 staff ($91/mo), actiTIME ($6) at 15 staff ($90/mo), and WebWork Tracker ($3.99) at 23 staff ($91.77/mo). At 50 staff with 0 viewers, ProofHub remains $89/mo ($1,068/yr) and Basecamp Pro Unlimited is $329/mo ($3,948/yr), while Harvest hits $450/mo ($5,400/yr), Time Doctor hits $600/mo ($7,200/yr), and Scoro Core hits $850/mo ($10,200/yr).",
+        "Clockify sits in its own category: core time tracking stays $0 for unlimited users and viewers. Teams only pay ($5.49/user/mo annual or $6.99/user/mo monthly on Standard) when they need timesheet approvals and invoicing. Note that ProofHub, Basecamp, and Tick do not include built-in invoicing on their published core plans, so factor in existing accounting or invoicing software when comparing totals."
+      ],
+      "bullets": [
+        "Break-even vs. Basecamp Pro Unlimited ($329/mo, 0 viewers, annual): Scoro Core overtakes at 20 staff ($340/mo); Time Doctor at 28 staff ($336/mo); Harvest at 37 staff ($333/mo); Float/Runn at 48 staff ($336/mo); actiTIME at 55 staff ($330/mo); WebWork Tracker at 83 staff ($331.17/mo).",
+        "High-headcount actiTIME options: Beyond $6/user/mo annual, actiTIME offers $5/user at scale, a $1,250/mo unlimited flat tier, and a one-time $120/user self-hosted license.",
+        "One-time license break-even: At $6/user/mo ($72/user/yr), actiTIME's $120/user self-hosted license equals 20 months of cloud seats ($1,200 upfront vs. $1,440 over 24 months for 10 users, excluding your server hosting)."
+      ]
+    },
+    {
+      "heading": "Open-Source Self-Hosting and How to Choose",
+      "paragraphs": [
+        "For technically staffed studios or teams crossing 30–50 seats, open-source self-hosting drops recurring license fees to $0 with unlimited users and viewers. In TimeMerlin's verified directory, Kimai (5,224 GitHub stars, updated 2026-12-20) and solidtime (9,188 GitHub stars, updated 2026-12-17) both ship under AGPL-3.0. Software cost is zero, but total cost still includes infrastructure and staff time: an illustrative $15–$50/mo VPS allowance plus backups, upgrades, and security patching (internal budgeting example only, not vendor pricing).",
+        "Match the billing model to your actual headcount, client access needs, and invoicing setup—not the lowest headline rate on a pricing card."
+      ],
+      "bullets": [
+        "1–5 staff: Start with free tiers (Toggl Track up to 5 users, Clockify unlimited core, Harvest/Paymo/Clockodo 1 user) or zero-minimum seats like My Hours ($4), Paymo ($5.90), and ActiveCollab's $12.50/mo 3-seat bundle. Avoid 5-seat minimums unless you need the extra integrations immediately.",
+        "6–15 staff: Compare zero-viewer per-seat billing against free-guest tools (TrackingTime $4.50, Paymo $5.90, Float/Runn $7, Bonsai $9, ActiveCollab $10) and ProofHub's $89/mo cap if client viewers are frequent.",
+        "16–50 staff: Audit flat-cap plans (ProofHub $89/mo, Basecamp Pro Unlimited $329/mo, Tick $49–$149/mo by project count) against negotiated annual tiers before renewing per-seat contracts.",
+        "50+ staff with internal IT: Benchmark SaaS renewals against flat-fee enterprise tiers (such as actiTIME's $1,250/mo unlimited option) or self-hosted Kimai/solidtime plus real hosting and maintenance hours."
+      ]
+    }
+  ],
+  "disclaimer": "All vendor rates reflect publicly published USD pricing verified on 2026-12-20 in the TimeMerlin catalog and may change without notice; illustrative VPS hosting figures are budgeting examples only. These figures are for internal agency budgeting reference only and do not constitute payroll tax, labor-law, or legal advice."
+}
