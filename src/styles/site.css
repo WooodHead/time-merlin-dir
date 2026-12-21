@@ -568,7 +568,7 @@ article.tm-row:hover {
 
 .tm-price-sub {
   font-family: var(--tm-font-mono);
-  font-size: 11px;
+  font-size: 12px;
   color: var(--tm-muted);
   margin-top: 2px;
 }
@@ -606,7 +606,7 @@ article.tm-row:hover {
 }
 
 .tm-tag {
-  font-size: 11.5px;
+  font-size: 12px;
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 999px;
@@ -811,16 +811,83 @@ article.tm-row:hover {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   margin-top: 24px;
+  align-items: stretch;
 }
 
 .tm-pricing-grid > * { min-width: 0; }
+
+.tm-panel-pro {
+  border-color: var(--tm-accent);
+  background: #fffcfd;
+}
+
+.tm-tier-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* 优惠码胶囊：字号不低于 12px，单行显示 */
+.tm-promo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-family: var(--tm-font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  background: var(--tm-accent-soft);
+  color: var(--tm-accent);
+}
+
+.tm-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin: 4px 0;
+}
 
 .tm-price-figure {
   font-family: var(--tm-font-mono);
   font-size: 38px;
   font-weight: 700;
   line-height: 1.1;
-  margin: 8px 0;
+  margin: 0;
+}
+
+.tm-price-strike {
+  font-family: var(--tm-font-mono);
+  font-size: 18px;
+  color: var(--tm-muted);
+  text-decoration: line-through;
+}
+
+.tm-plan-list {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 14px;
+  color: var(--tm-muted);
+  flex: 1;
+}
+
+.tm-plan-list li::before {
+  content: "· ";
+  color: var(--tm-accent);
+  font-weight: 700;
+}
+
+.tm-plan-guarantee {
+  margin: 0;
+  font-size: 12px;
+  color: var(--tm-muted);
 }
 
 .tm-signin-bar {
@@ -833,6 +900,38 @@ article.tm-row:hover {
   border-radius: 10px;
   background: var(--tm-rail);
   margin-top: 20px;
+}
+
+/* 无边框纯底色 WindSeed 全站会员横幅 */
+.tm-allaccess {
+  margin-top: 26px;
+  padding: 24px 26px;
+  border-radius: 10px;
+  background: var(--tm-accent-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.tm-allaccess-copy {
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tm-allaccess-copy h2 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--tm-ink);
+}
+
+.tm-allaccess-copy p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--tm-muted);
 }
 
 /* Floating compare bar */
