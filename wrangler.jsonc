@@ -51,12 +51,7 @@
         "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
         "INDEXNOW_KEY": "8539844b2a0858e20500e0032be97c6d"
       },
-      "routes": [
-        {
-          "pattern": "timemerlin-dev.windseed.app/*",
-          "zone_name": "windseed.app"
-        }
-      ],
+      "routes": [],
       "d1_databases": [
         {
           "binding": "DB",
@@ -82,6 +77,10 @@
       "routes": [
         {
           "pattern": "timemerlin.windseed.app/*",
+          "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "timemerlin-dev.windseed.app/*",
           "zone_name": "windseed.app"
         }
       ],
